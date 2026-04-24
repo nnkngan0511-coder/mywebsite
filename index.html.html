@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Trang Cá Nhân Hai Người</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:linear-gradient(135deg,#fff7fb,#f3f0ff);color:#4b4453;line-height:1.6}
+header{padding:70px 20px;text-align:center;background:white;box-shadow:0 4px 20px rgba(0,0,0,.06)}
+header h1{font-size:52px;color:#c06c84}
+header p{max-width:700px;margin:15px auto;font-size:18px}
+nav{display:flex;justify-content:center;gap:25px;padding:18px;background:#fdeff4;position:sticky;top:0}
+nav a{text-decoration:none;color:#7d5a7b;font-weight:bold}
+section{padding:70px 12%}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center}
+.card{background:white;padding:30px;border-radius:30px;box-shadow:0 10px 30px rgba(0,0,0,.08)}
+.card img{width:100%;height:320px;object-fit:cover;border-radius:20px}
+.card h2{margin:20px 0;color:#c06c84}
+.btn{display:inline-block;background:#c06c84;color:white;padding:12px 24px;border-radius:30px;text-decoration:none;margin-top:15px}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:25px}
+.skill-box{background:#ffffff;padding:25px;border-radius:22px;box-shadow:0 6px 18px rgba(0,0,0,.05)}
+.projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:30px}
+.project{background:white;padding:22px;border-radius:24px;border:1px solid #f2dce7}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:35px}
+footer{text-align:center;padding:35px;background:#fff}
+@media(max-width:900px){.hero,.contact{grid-template-columns:1fr}header h1{font-size:36px}}
+</style>
+</head>
+<body>
+<header>
+<h1>Trang Giới Thiệu Cặp Đôi Cá Nhân</h1>
+<p>Phong cách nhẹ nhàng,tinh tế và chuyên nghiệp — giới thiệu hai cá nhân với dấu ấn riêng nhưng hài hòa.</p>
+</header>
+
+<nav>
+<a href="#gioithieu">Giới thiệu</a>
+<a href="#kynang">Kỹ năng</a>
+<a href="#duan">Dự án</a>
+<a href="#lienhe">Liên hệ</a>
+</nav>
+
+<section id="gioithieu">
+<div class="hero">
+<div class="card">
+<img src="kngan.jpg" alt="Kim Ngân">
+<h2>Kim Ngân</h2>
+<p>Định hướng thiết kế sáng tạo, truyền thông số và xây dựng thương hiệu cá nhân.</p>
+<ul>
+<li>Thiết kế giao diện</li>
+<li>Content sáng tạo</li>
+<li>Quản lý dự án</li>
+</ul>
+<a class="btn" href="#">Hồ sơ chi tiết</a>
+</div>
+<div class="card">
+<img src="dkhoimup.jpg" alt="Đinh Khôi">
+<h2>Đình Khôi</h2>
+<p>Tập trung phát triển web, truyền thông hình ảnh và giải pháp trải nghiệm người dùng.</p>
+<ul>
+<li>Đẹp trai có gì sai</li>
+<li>Thiết kế thương hiệu</li>
+<li>Nghiên cứu phim Nhật </li>
+</ul>
+<a class="btn" href="#">Hồ sơ chi tiết</a>
+</div>
+</div>
+</section>
+
+<section id="kynang">
+<h2 style="text-align:center;margin-bottom:35px;color:#c06c84">Kỹ Năng Nổi Bật</h2>
+<div class="skills">
+<div class="skill-box"><h3>Thiết Kế</h3><p>Canva, bố cục hiện đại, nhận diện hình ảnh.</p></div>
+<div class="skill-box"><h3>Phát Triển Web</h3><p>HTML, CSS.</p></div>
+<div class="skill-box"><h3>Truyền Thông</h3><p>Xây dựng nội dung, mạng xã hội.</p></div>
+<div class="skill-box"><h3>Làm Việc Nhóm</h3><p>Tư duy phối hợp, quản lý thời gian và trình bày ý tưởng.</p></div>
+</div>
+</section>
+
+<section id="duan">
+<h2 style="text-align:center;margin-bottom:35px;color:#c06c84">Dự Án Tiêu Biểu</h2>
+<div class="projects">
+<div class="project">
+<h3>Hồ Sơ Thương Hiệu Cá Nhân</h3>
+<p>Thiết kế bộ nhận diện và website giới thiệu cá nhân.</p>
+</div>
+<div class="project">
+<h3>Trang Quảng Bá Sự Kiện</h3>
+<p>Trang quảng bá sự kiện với phong cách mềm mại, nữ tính.</p>
+</div>
+<div class="project">
+<h3>Không Gian Chia Sẻ Song Hành</h3>
+<p>Không gian chia sẻ kiến thức, sở thích và trải nghiệm.</p>
+</div>
+</div>
+</section>
+
+<section id="lienhe">
+<h2 style="text-align:center;margin-bottom:35px;color:#c06c84">Liên Hệ</h2>
+<div class="contact">
+<div class="card">
+<h3>Kim Ngân</h3>
+<p>Email: nnkngan0511@email.com</p>
+</div>
+<div class="card">
+<h3>Đình Khôi</h3>
+<p>Email: wwegmer@email.com</p>
+</div>
+</div>
+</section>
+
+<footer>
+<p>© 2026 Trang Cá Nhân Hai Người | Elegant Personal Website</p>
+</footer>
+
+</body>
+</html>
